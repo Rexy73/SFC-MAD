@@ -25,11 +25,3 @@ This repository contains core Android lab programs covering UI fundamentals, nav
 | **`Read\write local data code`** | Local file storage operations on Android devices for persisting and retrieving user data[cite: 1]. |
 | **`email code`** | Integrating Android intents to compose and send emails through installed email clients[cite: 1]. |
 | **`sms code`** | Sending SMS messages programmatically using Android's messaging APIs/intents[cite: 1]. |
-
----
-
-## 🚀 How to Run
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/Rexy73/SFC-MAD.git](https://github.com/Rexy73/SFC-MAD.git)
